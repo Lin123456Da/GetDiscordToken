@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        margin: 0;
+        padding: 10px;
+        width: 260px; /* 缩小宽度 */
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: #0f1117;
+        color: #fff;
+      }
+
+      h1 {
+        font-size: 13px;
+        margin: 0 0 8px;
+        font-weight: 600;
+        opacity: 0.85;
+      }
+
+      .box {
+        background: #1a1d27;
+        border-radius: 12px;
+        padding: 9px;
+        font-size: 11px;
+        line-height: 1.35;
+        word-break: break-all;
+        min-height: 55px; /* 更紧凑 */
+        cursor: pointer;
+      }
+
+      .placeholder {
+        opacity: 0.4;
+      }
+
+      button {
+        width: 100%;
+        margin-top: 10px;
+        padding: 7px;
+        border: none;
+        border-radius: 10px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        background: linear-gradient(135deg, #5865f2, #4752c4);
+        color: white;
+      }
+
+      button:hover {
+        opacity: 0.9;
+      }
+
+      /* ✅ meta + status 同行 */
+      .info {
+        margin-top: 7px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 10px;
+        opacity: 0.65;
+        white-space: nowrap;
+      }
+
+      #status {
+        text-align: right;
+        opacity: 0.9;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Discord Token</h1>
+
+    <div id="tokenBox" class="box placeholder">
+      尚未捕获 Token，请先打开 Discord 页面。
+    </div>
+
+    <button id="copyBtn" disabled>复制</button>
+
+    <!-- ✅ 同行显示 -->
+    <div class="info">
+      <div id="meta"></div>
+      <div id="status"></div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
